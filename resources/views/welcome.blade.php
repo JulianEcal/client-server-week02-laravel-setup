@@ -181,12 +181,12 @@
 
         <div class="info">
             <span class="label">Student Name</span>
-            <span class="value">Your Name</span>
+            <span class="value">Julian Mark Ecal</span>
         </div>
 
         <div class="info">
             <span class="label">Student Number</span>
-            <span class="value">Your Student Number</span>
+            <span class="value">0124-0482</span>
         </div>
 
         <div class="info">
@@ -196,7 +196,7 @@
 
         <div class="info">
             <span class="label">Section</span>
-            <span class="value">CCS-2036-034</span>
+            <span class="value">BSIT-3D</span>
         </div>
 
         <div class="info">
